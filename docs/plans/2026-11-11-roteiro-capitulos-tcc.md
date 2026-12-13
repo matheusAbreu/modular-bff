@@ -25,14 +25,14 @@
 
 ## 1. Ordem de escrita (diferente da ordem do documento)
 
-1. **Desenvolvimento (cap. 6)**: é o que você conhece de cor, porque descreve o código. Destrava a escrita.
-2. **Proposta (cap. 4)**: com o protótipo descrito, a ideia geral fica fácil de abstrair.
-3. **Metodologia (cap. 5)**: define as PPs e as métricas que a Avaliação vai responder.
-4. **Avaliação (cap. 7)**: segue a Metodologia, uma PP por vez.
-5. **Referencial (cap. 2)** e **Trabalhos Relacionados (cap. 3)**: agora você sabe exatamente quais conceitos e quais alternativas o texto usa. Nada entra que não seja usado.
-6. **Conclusão (cap. 8)**.
-7. **Introdução (cap. 1)**: por último, porque só agora se sabe o que o trabalho de fato estabeleceu.
-8. **Resumo/Abstract**: depois de tudo.
+1. >~~**Desenvolvimento (cap. 6)**~~: é o que você conhece de cor, porque descreve o código. Destrava a escrita.
+2. >**Proposta (cap. 4)**: com o protótipo descrito, a ideia geral fica fácil de abstrair.
+3. >**Metodologia (cap. 5)**: define as PPs e as métricas que a Avaliação vai responder.
+4. >**Avaliação (cap. 7)**: segue a Metodologia, uma PP por vez.
+5. >**Referencial (cap. 2)** e **Trabalhos Relacionados (cap. 3)**: agora você sabe exatamente quais conceitos e quais alternativas o texto usa. Nada entra que não seja usado.
+6. >**Conclusão (cap. 8)**.
+7. >**Introdução (cap. 1)**: por último, porque só agora se sabe o que o trabalho de fato estabeleceu.
+8. >**Resumo/Abstract**: depois de tudo.
 
 **Motivação:** escrever a introdução primeiro leva a prometer o que a avaliação não entrega. Esse foi o caso real deste projeto: a tese teve de ser reancorada no ponto de entrada (ROADMAP §1.1).
 
